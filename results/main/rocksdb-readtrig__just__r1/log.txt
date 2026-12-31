@@ -1,0 +1,5 @@
+rocksdb-readtrig / just (RocksDB 11.14.0)
+  load... 42.0225 s
+  write... 588.448 s
+  read... 600.006 s
+  checking every record... ok

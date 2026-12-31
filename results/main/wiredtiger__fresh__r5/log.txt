@@ -1,0 +1,4 @@
+wiredtiger / fresh (WiredTiger 11.3.1: (November 13, 2024))
+  load... 93.5039 s
+  read... 600.005 s
+  checking every record... ok

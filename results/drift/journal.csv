@@ -1,0 +1,4 @@
+run,start_utc,end_utc,secs,exit,stolen_cpu_pct,disk_wait_pct
+rocksdb-universal__fresh__r1,2026-12-27T11:29:42Z,2026-12-27T11:46:48Z,1026,0,0.0,66.59
+wiredtiger__fresh__r1,2026-12-27T11:47:18Z,2026-12-27T11:59:51Z,753,0,0.0,76.24
+rocksdb-leveled__just__r1,2026-12-27T12:00:21Z,2026-12-27T12:21:31Z,1270,0,0.0,57.79

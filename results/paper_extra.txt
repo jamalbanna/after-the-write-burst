@@ -1,0 +1,128 @@
+
+## leveled main
+  scan just/rested/fresh 2397 (1981 to 2575) n=5 | 1190 (1081 to 1204) n=5 | 929 (918 to 935) n=5
+  scan just vs fresh, times 2.58 (2.16 to 2.75) n=5
+  scan lasting % 28.7 (16.1 to 30.2) n=5 | temporary us 1307 (786 to 1481) n=5 | lasting us 266 (150 to 277) n=5
+  scan share removed by rest % 84 (74 to 91) n=5
+  get just/rested/fresh 269 (245 to 283) n=5 | 170 (168 to 170) n=5 | 162 (160 to 163) n=5
+  get just vs fresh, times 1.66 (1.53 to 1.75) n=5
+  get lasting % 4.8 (3.7 to 6.1) n=5 | temporary us 99 (76 to 115) n=5 | lasting us 8 (6 to 10) n=5
+  get share removed by rest % 93 (89 to 95) n=5
+  last 5 min scan just/rested/fresh 1137 (1106 to 1225) n=5 | 1185 (1078 to 1197) n=5 | 924 (921 to 928) n=5 | just vs rested % +0.0 (-6.6 to +12.7) n=5
+  idle work ended after s 235 (200 to 261) n=5 rest written GB 24.4 (20.0 to 26.8) n=5
+  blocks/s (or MB/s) from disk just 32004 (31579 to 32708) n=5
+  blocks/s (or MB/s) from disk rested 29656 (29593 to 30717) n=5
+  blocks/s (or MB/s) from disk fresh 30188 (29991 to 30524) n=5
+
+## leveled endure batch
+  scan just/rested/fresh 2296 (2126 to 2533) n=5 | 1068 (1038 to 1179) n=5 | 925 (919 to 936) n=5
+  scan just vs fresh, times 2.47 (2.31 to 2.73) n=5
+  scan lasting % 15.1 (12.2 to 27.9) n=5 | temporary us 1196 (1069 to 1465) n=5 | lasting us 140 (112 to 257) n=5
+  scan share removed by rest % 89 (81 to 92) n=5
+  get just/rested/fresh 265 (254 to 280) n=5 | 167 (166 to 171) n=5 | 161 (160 to 162) n=5
+  get just vs fresh, times 1.66 (1.59 to 1.74) n=5
+  get lasting % 4.1 (3.1 to 6.7) n=5 | temporary us 95 (87 to 114) n=5 | lasting us 7 (5 to 11) n=5
+  get share removed by rest % 94 (90 to 96) n=5
+  last 5 min scan just/rested/fresh 1106 (1076 to 1214) n=5 | 1061 (1032 to 1172) n=5 | 920 (916 to 927) n=5 | just vs rested % +2.3 (-5.6 to +17.6) n=5
+  idle work ended after s 244 (210 to 249) n=5 rest written GB 23.9 (21.4 to 26.3) n=5
+  blocks/s (or MB/s) from disk just 32642 (31773 to 33092) n=5
+  blocks/s (or MB/s) from disk rested 30894 (29619 to 30988) n=5
+  blocks/s (or MB/s) from disk fresh 30338 (30045 to 30591) n=5
+
+## leveled all 10
+  scan just/rested/fresh 2339 (1981 to 2575) n=10 | 1095 (1038 to 1204) n=10 | 926 (918 to 936) n=10
+  scan just vs fresh, times 2.52 (2.16 to 2.75) n=10
+  scan lasting % 17.4 (12.2 to 30.2) n=10 | temporary us 1252 (786 to 1481) n=10 | lasting us 162 (112 to 277) n=10
+  scan share removed by rest % 88 (74 to 92) n=10
+  get just/rested/fresh 267 (245 to 283) n=10 | 169 (166 to 171) n=10 | 161 (160 to 163) n=10
+  get just vs fresh, times 1.66 (1.53 to 1.75) n=10
+  get lasting % 4.3 (3.1 to 6.7) n=10 | temporary us 97 (76 to 115) n=10 | lasting us 7 (5 to 11) n=10
+  get share removed by rest % 93 (89 to 96) n=10
+  last 5 min scan just/rested/fresh 1131 (1076 to 1225) n=10 | 1093 (1032 to 1197) n=10 | 923 (916 to 928) n=10 | just vs rested % +1.1 (-6.6 to +17.6) n=10
+  idle work ended after s 240 (200 to 261) n=10 rest written GB 24.1 (20.0 to 26.8) n=10
+  blocks/s (or MB/s) from disk just 32384 (31579 to 33092) n=10
+  blocks/s (or MB/s) from disk rested 30323 (29593 to 30988) n=10
+  blocks/s (or MB/s) from disk fresh 30309 (29991 to 30591) n=10
+
+## readtrig
+  scan just/rested/fresh 2032 (1926 to 2632) n=5 | 1110 (1066 to 1212) n=5 | 926 (912 to 933) n=5
+  scan just vs fresh, times 2.18 (2.08 to 2.84) n=5
+  scan lasting % 19.0 (16.8 to 31.0) n=5 | temporary us 922 (836 to 1420) n=5 | lasting us 177 (153 to 287) n=5
+  scan share removed by rest % 84 (83 to 85) n=5
+  get just/rested/fresh 250 (239 to 295) n=5 | 169 (166 to 183) n=5 | 161 (159 to 161) n=5
+  get just vs fresh, times 1.55 (1.49 to 1.84) n=5
+  get lasting % 4.6 (4.1 to 13.6) n=5 | temporary us 82 (73 to 123) n=5 | lasting us 7 (7 to 22) n=5
+  get share removed by rest % 92 (79 to 92) n=5
+  last 5 min scan just/rested/fresh 1169 (1093 to 1180) n=5 | 1116 (1057 to 1210) n=5 | 925 (905 to 935) n=5 | just vs rested % +5.7 (-4.2 to +10.6) n=5
+  idle work ended after s 263 (240 to 289) n=5 rest written GB 26.9 (23.3 to 29.5) n=5
+  blocks/s (or MB/s) from disk just 31794 (31704 to 32645) n=5
+  blocks/s (or MB/s) from disk rested 30418 (29452 to 30823) n=5
+  blocks/s (or MB/s) from disk fresh 30257 (30232 to 30669) n=5
+
+## universal
+  scan just/rested/fresh 2648 (2046 to 3461) n=5 | 2615 (2266 to 2868) n=5 | 918 (879 to 926) n=5
+  scan just vs fresh, times 2.88 (2.33 to 3.76) n=5
+  scan lasting % 184.8 (146.9 to 209.8) n=5 | temporary us 358 (-347 to 641) n=5 | lasting us 1697 (1348 to 1942) n=5
+  scan share removed by rest % 21 (-30 to 25) n=5
+  get just/rested/fresh 220 (204 to 229) n=5 | 186 (184 to 190) n=5 | 163 (162 to 165) n=5
+  get just vs fresh, times 1.35 (1.26 to 1.41) n=5
+  get lasting % 14.5 (13.5 to 15.1) n=5 | temporary us 34 (20 to 44) n=5 | lasting us 24 (22 to 25) n=5
+  get share removed by rest % 59 (48 to 67) n=5
+  last 5 min scan just/rested/fresh 2246 (906 to 3005) n=5 | 2613 (2263 to 2861) n=5 | 913 (884 to 930) n=5 | just vs rested % -0.8 (-61.9 to +6.4) n=5
+  idle work ended after s 96 (63 to 105) n=5 rest written GB 10.9 (7.1 to 11.5) n=5
+  blocks/s (or MB/s) from disk just 33362 (33031 to 34107) n=5
+  blocks/s (or MB/s) from disk rested 31742 (30867 to 33647) n=5
+  blocks/s (or MB/s) from disk fresh 30301 (30007 to 30799) n=5
+
+## endure
+  scan just/rested/fresh 2480 (2054 to 2722) n=5 | 1191 (1119 to 1331) n=5 | 932 (916 to 942) n=5
+  scan just vs fresh, times 2.63 (2.20 to 2.97) n=5
+  scan lasting % 27.3 (18.9 to 45.3) n=5 | temporary us 1361 (823 to 1391) n=5 | lasting us 255 (178 to 415) n=5
+  scan share removed by rest % 84 (73 to 88) n=5
+  get just/rested/fresh 271 (243 to 283) n=5 | 169 (168 to 173) n=5 | 162 (159 to 163) n=5
+  get just vs fresh, times 1.67 (1.50 to 1.78) n=5
+  get lasting % 4.5 (3.4 to 8.8) n=5 | temporary us 101 (72 to 110) n=5 | lasting us 7 (6 to 14) n=5
+  get share removed by rest % 92 (89 to 95) n=5
+  last 5 min scan just/rested/fresh 1296 (1273 to 1309) n=5 | 1183 (1114 to 1333) n=5 | 930 (909 to 943) n=5 | just vs rested % +10.6 (-4.2 to +15.8) n=5
+  idle work ended after s 247 (211 to 262) n=5 rest written GB 24.7 (21.4 to 27.3) n=5
+  blocks/s (or MB/s) from disk just 32194 (31671 to 32601) n=5
+  blocks/s (or MB/s) from disk rested 30923 (30042 to 31524) n=5
+  blocks/s (or MB/s) from disk fresh 30133 (29904 to 30727) n=5
+
+## wiredtiger
+  scan just/rested/fresh 1064 (1062 to 1073) n=5 | 1073 (1069 to 1079) n=5 | 1071 (1069 to 1075) n=5
+  scan just vs fresh, times 1.00 (0.99 to 1.00) n=5
+  scan lasting % 0.3 (-0.2 to 0.4) n=5 | temporary us -7 (-16 to 2) n=5 | lasting us 3 (-2 to 4) n=5
+  get just/rested/fresh 388 (388 to 389) n=5 | 388 (387 to 388) n=5 | 388 (387 to 388) n=5
+  get just vs fresh, times 1.00 (1.00 to 1.00) n=5
+  get lasting % -0.1 (-0.1 to 0.1) n=5 | temporary us 1 (-0 to 2) n=5 | lasting us -0 (-0 to 1) n=5
+  last 5 min scan just/rested/fresh 1063 (1054 to 1076) n=5 | 1067 (1065 to 1078) n=5 | 1072 (1064 to 1078) n=5 | just vs rested % -0.5 (-1.8 to +0.8) n=5
+  idle work ended after s 271 (257 to 276) n=5 rest written GB 0.0 (0.0 to 0.0) n=5
+  blocks/s (or MB/s) from disk just 247 (247 to 247) n=5
+  blocks/s (or MB/s) from disk rested 247 (247 to 247) n=5
+  blocks/s (or MB/s) from disk fresh 247 (247 to 247) n=5
+
+## universal just, each repeat: size, runs, last-5-min scan, fresh
+r1 19.5 3 2246
+r2 24.1 4 2866
+r3 17.5 4 1912
+r4 24.5 4 3005
+r5 10.3 1 906
+
+## Endure vs leveled, same batch, paired
+just scan % +4.1 (-10.5 to +19.3) n=5
+just get % +1.4 (-10.1 to +6.8) n=5
+rested scan % +11.5 (+6.7 to +12.9) n=5
+rested get % +1.3 (+0.8 to +1.9) n=5
+fresh scan % +0.4 (-0.6 to +1.8) n=5
+fresh get % +0.7 (-0.7 to +1.2) n=5
+just updates/s % +1.5 (-8.8 to +7.4) n=5
+rested updates/s % +1.1 (-10.9 to +10.3) n=5
+
+## first 10 s of scans after the burst, ms
+endure rocksdb-endure 71.0 (31.1 to 114.9) n=5
+endure rocksdb-leveled 82.6 (31.4 to 111.1) n=5
+main rocksdb-leveled 60.1 (30.4 to 98.6) n=5
+main rocksdb-readtrig 74.6 (69.3 to 107.7) n=5
+main rocksdb-universal 101.0 (95.5 to 111.4) n=5
+main wiredtiger 1.1 (1.1 to 1.2) n=5

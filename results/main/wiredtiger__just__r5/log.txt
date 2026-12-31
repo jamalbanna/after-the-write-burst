@@ -1,0 +1,6 @@
+wiredtiger / just (WiredTiger 11.3.1: (November 13, 2024))
+  load... 94.2599 s
+  write...[1798080489:964399][30486:0x785494a2b6c0], sweep-server: [WT_VERB_DEFAULT][WARNING]: Session 14 (@: 0x0x78549eb6b250 name: connection-open-session) did not run a sweep for 60 minutes.
+ 4515.42 s
+  read... 600.008 s
+  checking every record... ok

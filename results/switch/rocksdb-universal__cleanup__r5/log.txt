@@ -1,0 +1,5 @@
+rocksdb-universal / cleanup (RocksDB 11.14.0)
+  load... 243.946 s
+  write... 672.268 s
+  read... 1800 s
+  checking every record... ok

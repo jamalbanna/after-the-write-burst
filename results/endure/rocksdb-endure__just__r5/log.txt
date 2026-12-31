@@ -1,0 +1,5 @@
+rocksdb-endure / just (RocksDB 11.14.0)
+  load... 42.0311 s
+  write... 541.743 s
+  read... 600.009 s
+  checking every record... ok

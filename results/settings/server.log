@@ -1,0 +1,77 @@
+2026-12-27T11:08:58Z starting results/settings-check rocksdb-universal25,wiredtiger-4k,rocksdb-universal,wiredtiger
+2026-12-27T11:09:36Z [1/12] rocksdb-universal__rested__r1: ok (38 s)
+2026-12-27T11:09:52Z [2/12] wiredtiger__fresh__r1: ok (14 s)
+2026-12-27T11:10:19Z [3/12] rocksdb-universal25__just__r1: ok (26 s)
+2026-12-27T11:10:36Z [4/12] rocksdb-universal__fresh__r1: ok (16 s)
+2026-12-27T11:11:04Z [5/12] wiredtiger-4k__fresh__r1: ok (26 s)
+2026-12-27T11:11:31Z [6/12] rocksdb-universal__just__r1: ok (26 s)
+2026-12-27T11:12:25Z [7/12] wiredtiger-4k__just__r1: ok (54 s)
+2026-12-27T11:14:19Z [8/12] wiredtiger__rested__r1: ok (112 s)
+2026-12-27T11:15:23Z [9/12] wiredtiger-4k__rested__r1: ok (63 s)
+2026-12-27T11:16:03Z [10/12] rocksdb-universal25__rested__r1: ok (39 s)
+2026-12-27T11:17:47Z [11/12] wiredtiger__just__r1: ok (102 s)
+2026-12-27T11:18:03Z [12/12] rocksdb-universal25__fresh__r1: ok (16 s)
+done, 0 failed
+ok          wiredtiger__just__r1  
+ok          wiredtiger__rested__r1  
+CPU taken by other customers: worst 0.0%
+12 good, 0 with problems
+2026-12-27T11:18:07Z starting results/settings-rehearsal rocksdb-universal25
+2026-12-27T11:19:22Z [1/2] rocksdb-universal25__fresh__r1: ok (75 s)
+2026-12-27T11:21:36Z [2/2] rocksdb-universal25__rested__r1: ok (129 s)
+done, 0 failed
+2026-12-27T11:21:41Z starting results/settings-rehearsal wiredtiger-4k
+2026-12-27T11:25:00Z [1/3] wiredtiger-4k__rested__r1: ok (198 s)
+2026-12-27T11:26:44Z [2/3] wiredtiger-4k__fresh__r1: ok (99 s)
+2026-12-27T11:29:35Z [3/3] wiredtiger-4k__just__r1: ok (167 s)
+done, 0 failed
+ok          wiredtiger-4k__just__r1  
+ok          wiredtiger-4k__rested__r1  
+CPU taken by other customers: worst 0.0%
+5 good, 0 with problems
+2026-12-27T11:29:42Z starting results/drift rocksdb-universal
+2026-12-27T11:46:48Z [1/1] rocksdb-universal__fresh__r1: ok (1026 s)
+done, 0 failed
+2026-12-27T11:47:18Z starting results/drift wiredtiger
+2026-12-27T11:59:51Z [1/1] wiredtiger__fresh__r1: ok (753 s)
+done, 0 failed
+2026-12-27T12:00:21Z starting results/drift rocksdb-leveled
+2026-12-27T12:21:31Z [1/1] rocksdb-leveled__just__r1: ok (1270 s)
+done, 0 failed
+ok          rocksdb-universal__fresh__r1  
+ok          wiredtiger__fresh__r1  
+CPU taken by other customers: worst 0.0%
+3 good, 0 with problems
+ok        rocksdb-leveled__just__r1       updates/s                34571 was    35772  -3.4%
+ok        rocksdb-universal__fresh__r1    read_scan_mean_us          830 was      918  -9.6%
+ok        rocksdb-universal__fresh__r1    read_get_mean_us           149 was      163  -8.4%
+ok        wiredtiger__fresh__r1           read_scan_mean_us         1071 was     1071  -0.0%
+ok        wiredtiger__fresh__r1           read_get_mean_us           388 was      388  +0.0%
+2026-12-27T12:22:03Z starting results/settings rocksdb-universal25
+2026-12-27T12:37:44Z [1/10] rocksdb-universal25__fresh__r1: ok (940 s)
+2026-12-27T13:10:26Z [2/10] rocksdb-universal25__rested__r1: ok (1932 s)
+2026-12-27T13:27:51Z [3/10] rocksdb-universal25__fresh__r2: ok (1015 s)
+2026-12-27T14:01:17Z [4/10] rocksdb-universal25__rested__r2: ok (1976 s)
+2026-12-27T14:18:26Z [5/10] rocksdb-universal25__fresh__r3: ok (998 s)
+2026-12-27T14:51:44Z [6/10] rocksdb-universal25__rested__r3: ok (1967 s)
+2026-12-27T15:09:08Z [7/10] rocksdb-universal25__fresh__r4: ok (1014 s)
+2026-12-27T15:41:52Z [8/10] rocksdb-universal25__rested__r4: ok (1933 s)
+2026-12-27T16:15:54Z [9/10] rocksdb-universal25__rested__r5: ok (2012 s)
+2026-12-27T16:33:44Z [10/10] rocksdb-universal25__fresh__r5: ok (1039 s)
+done, 0 failed
+2026-12-27T16:34:14Z starting results/settings wiredtiger-4k
+2026-12-27T17:22:49Z [1/9] wiredtiger-4k__rested__r1: ok (2915 s)
+2026-12-27T17:45:31Z [2/9] wiredtiger-4k__fresh__r1: ok (1332 s)
+2026-12-27T18:29:36Z [3/9] wiredtiger-4k__just__r1: ok (2614 s)
+2026-12-27T19:18:39Z [4/9] wiredtiger-4k__rested__r2: ok (2913 s)
+2026-12-27T19:41:21Z [5/9] wiredtiger-4k__fresh__r2: ok (1331 s)
+2026-12-27T20:25:25Z [6/9] wiredtiger-4k__just__r2: ok (2614 s)
+2026-12-27T21:14:30Z [7/9] wiredtiger-4k__rested__r3: ok (2915 s)
+2026-12-27T21:37:11Z [8/9] wiredtiger-4k__fresh__r3: ok (1331 s)
+2026-12-27T22:21:14Z [9/9] wiredtiger-4k__just__r3: ok (2612 s)
+done, 0 failed
+ok          wiredtiger-4k__rested__r2  
+ok          wiredtiger-4k__rested__r3  
+CPU taken by other customers: worst 0.0%
+19 good, 0 with problems
+2026-12-27T22:21:47Z FINISHED settings

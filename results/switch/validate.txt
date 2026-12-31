@@ -1,0 +1,27 @@
+ok          rocksdb-leveled__cleanup__r1  
+ok          rocksdb-leveled__cleanup__r2  
+ok          rocksdb-leveled__cleanup__r3  
+ok          rocksdb-leveled__cleanup__r4  
+ok          rocksdb-leveled__cleanup__r5  
+ok          rocksdb-leveled__just__r1  
+ok          rocksdb-leveled__just__r2  
+ok          rocksdb-leveled__just__r3  
+ok          rocksdb-leveled__just__r4  
+ok          rocksdb-leveled__just__r5  
+ok          rocksdb-universal__cleanup__r1  
+ok          rocksdb-universal__cleanup__r2  
+ok          rocksdb-universal__cleanup__r3  
+ok          rocksdb-universal__cleanup__r4  
+ok          rocksdb-universal__cleanup__r5  
+ok          rocksdb-universal__just__r1  
+ok          rocksdb-universal__just__r2  
+ok          rocksdb-universal__just__r3  
+ok          rocksdb-universal__just__r4  
+ok          rocksdb-universal__just__r5  
+ok          rocksdb-universal__switch__r1  
+ok          rocksdb-universal__switch__r2  
+ok          rocksdb-universal__switch__r3  
+ok          rocksdb-universal__switch__r4  
+ok          rocksdb-universal__switch__r5  
+CPU taken by other customers: worst 0.0%
+25 good, 0 with problems

@@ -1,0 +1,14 @@
+lasting scans {'rocksdb-leveled': (28.7, 16.1, 30.2), 'rocksdb-readtrig': (19.0, 16.8, 31.0), 'rocksdb-universal': (184.8, 146.9, 209.8), 'wiredtiger': (0.3, -0.2, 0.4)}
+lasting gets {'rocksdb-leveled': (4.8, 3.7, 6.1), 'rocksdb-readtrig': (4.6, 4.1, 13.6), 'rocksdb-universal': (14.5, 13.5, 15.1), 'wiredtiger': (-0.1, -0.1, 0.1)}
+10 repeats scan/get (17.4, 12.2, 30.2) (4.3, 3.1, 6.7)
+WiredTiger largest pair gap % 1.51 KB/op {27.52, 27.51, 27.53}
+burst minutes {'rocksdb-leveled': (9.6, 8.9, 10.1), 'rocksdb-readtrig': (9.4, 8.6, 9.8), 'rocksdb-universal': (11.3, 10.5, 12.7), 'wiredtiger': (75.3, 75.2, 75.4)}
+WT/leveled updates 8.08 universal/WT 6.62
+settle/recover {('rocksdb-leveled', 'scan'): [[241, 302, 331, 272, 271], [None, None, None, None, None]], ('rocksdb-leveled', 'get'): [[251, 302, 341, 272, 271], [281, 352, 371, 382, 311]], ('rocksdb-readtrig', 'scan'): [[222, 222, 292, 232, 321], [None, None, None, None, None]], ('rocksdb-readtrig', 'get'): [[222, 232, 292, 242, 321], [262, 282, 322, 272, 361]], ('rocksdb-universal', 'scan'): [[91, 112, 162, 91, 291], [None, None, None, None, 291]], ('rocksdb-universal', 'get'): [[91, 112, 162, 91, 301], [None, None, 362, None, 321]]}
+rested runs recovered scans []
+read-triggered [('just', 'r1', 0, 20.0), ('just', 'r2', 0, 20.3), ('just', 'r3', 0, 27.2), ('just', 'r4', 0, 21.8), ('just', 'r5', 0, 30.5), ('rested', 'r1', 0, 0.0), ('rested', 'r2', 0, 0.0), ('rested', 'r3', 6, 5.5), ('rested', 'r4', 0, 0.0), ('rested', 'r5', 0, 0.0), ('fresh', 'r1', 0, 0.0), ('fresh', 'r2', 0, 0.0), ('fresh', 'r3', 0, 0.0), ('fresh', 'r4', 0, 0.0), ('fresh', 'r5', 0, 0.0)]
+fresh runs count {('main', 'rocksdb-leveled'): [5, 5, 5, 5, 5], ('main', 'rocksdb-universal'): [4, 4, 4, 2, 1], ('endure', 'rocksdb-endure'): [5, 5, 5, 5, 5]}
+rested size universal (19.6, 17.9, 23.9)
+blocks/s rested+fresh (30343.0, 29452.0, 33647.0)
+extra GB leveled cleanup (10.8, -0.1, 13.3)
+scan just per-run ratios {'rocksdb-leveled': (2.58, 2.16, 2.75), 'rocksdb-readtrig': (2.18, 2.08, 2.84), 'rocksdb-universal': (2.88, 2.33, 3.76)}

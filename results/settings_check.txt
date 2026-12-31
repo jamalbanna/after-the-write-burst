@@ -1,0 +1,94 @@
+
+== rocksdb-leveled, 5 repeats
+  scan just    us 15426 (12017 to 20811) | per run [12017, 16947, 15426, 20811, 12185]
+  scan rested  us 1192 (1083 to 1205) | per run [1196, 1205, 1083, 1092, 1192]
+  scan fresh   us 930 (919 to 936) | per run [919, 936, 932, 930, 925]
+  scan just/fresh, times 16.554 (13.077 to 22.379)
+  scan rested/fresh, times 1.288 (1.162 to 1.302)
+  get just    us 1238 (1103 to 1616) | per run [1111, 1365, 1238, 1616, 1103]
+  get rested  us 170 (168 to 170) | per run [170, 170, 168, 170, 170]
+  get fresh   us 162 (160 to 163) | per run [160, 163, 162, 162, 161]
+  get just/fresh, times 7.654 (6.837 to 9.974)
+  get rested/fresh, times 1.049 (1.038 to 1.062)
+  updates/s 34623 (33089 to 37261) rested only 34013 (33358 to 35984)
+  burst: KB read/update 3.3 (3.0 to 3.5) written 4.9 (4.7 to 5.0) MB/s 282 (280 to 285)
+  rested: flush+compaction GB, burst and rest 100.9 (97.5 to 103.3)
+  compaction written during reads GB [0.0, 0.0, 0.0, 0.0, 0.0] sorted runs rested [3, 3, 3, 3, 3] fresh [5, 5, 5, 5, 5]
+  blocks per read, rested/fresh 1.12 (1.10 to 1.12)
+  size GB rested 11.5 (11.4 to 11.5) fresh 10.3 (10.3 to 10.3)
+  reads/s just 8305 (7830 to 9539) KB read per op 19.1 (17.2 to 20.8)
+  reads/s rested 14711 (14650 to 15437) KB read per op 11.6 (11.3 to 11.6)
+  reads/s fresh 16753 (16659 to 16949) KB read per op 10.4 (10.4 to 10.4)
+
+== rocksdb-universal, 5 repeats
+  scan just    us 9723 (8964 to 10643) | per run [8964, 9723, 10643, 10295, 9707]
+  scan rested  us 2618 (2269 to 2870) | per run [2269, 2870, 2618, 2824, 2395]
+  scan fresh   us 919 (880 to 926) | per run [919, 926, 919, 921, 880]
+  scan just/fresh, times 11.024 (9.756 to 11.581)
+  scan rested/fresh, times 2.848 (2.470 to 3.099)
+  get just    us 668 (602 to 709) | per run [602, 633, 695, 668, 709]
+  get rested  us 186 (185 to 190) | per run [185, 188, 186, 190, 185]
+  get fresh   us 163 (163 to 165) | per run [163, 164, 163, 165, 163]
+  get just/fresh, times 4.045 (3.707 to 4.358)
+  get rested/fresh, times 1.146 (1.135 to 1.152)
+  updates/s 29412 (26337 to 31716) rested only 29518 (27588 to 31716)
+  burst: KB read/update 3.9 (3.5 to 4.3) written 5.5 (5.3 to 6.1) MB/s 277 (274 to 279)
+  rested: flush+compaction GB, burst and rest 105.4 (103.4 to 118.0)
+  compaction written during reads GB [0.0, 0.0, 0.0, 0.0, 0.0] sorted runs rested [4, 4, 4, 4, 4] fresh [4, 4, 4, 2, 1]
+  blocks per read, rested/fresh 1.84 (1.69 to 2.13)
+  size GB rested 19.6 (17.9 to 23.9) fresh 10.3 (10.3 to 10.3)
+  reads/s just 8637 (7377 to 9740) KB read per op 19.9 (17.8 to 24.2)
+  reads/s rested 9319 (8779 to 10185) KB read per op 18.6 (17.0 to 21.2)
+  reads/s fresh 16792 (16630 to 17061) KB read per op 10.4 (10.4 to 10.4)
+
+== rocksdb-universal25, 5 repeats
+  scan rested  us 912 (805 to 940) | per run [830, 912, 940, 805, 915]
+  scan fresh   us 826 (809 to 838) | per run [838, 829, 821, 826, 809]
+  scan rested/fresh, times 1.100 (0.974 to 1.144)
+  get rested  us 152 (149 to 153) | per run [151, 152, 152, 149, 153]
+  get fresh   us 149 (148 to 151) | per run [151, 149, 149, 149, 148]
+  get rested/fresh, times 1.017 (0.996 to 1.038)
+  updates/s 31096 (29325 to 32334) rested only 31096 (29325 to 32334)
+  burst: KB read/update 3.7 (3.5 to 3.9) written 5.3 (5.1 to 5.5) MB/s 279 (277 to 280)
+  rested: flush+compaction GB, burst and rest 119.3 (113.9 to 127.5)
+  compaction written during reads GB [0.0, 0.0, 0.0, 0.0, 0.0] sorted runs rested [2, 2, 2, 1, 3] fresh [3, 3, 2, 2, 3]
+  blocks per read, rested/fresh 1.04 (1.00 to 1.05)
+  size GB rested 10.6 (10.3 to 10.7) fresh 10.3 (10.3 to 10.3)
+  reads/s rested 17596 (17319 to 18678) KB read per op 10.7 (10.4 to 10.8)
+  reads/s fresh 18453 (18241 to 18702) KB read per op 10.4 (10.4 to 10.4)
+
+== wiredtiger, 5 repeats
+  scan just    us 1064 (1062 to 1073) | per run [1073, 1064, 1062, 1070, 1063]
+  scan rested  us 1073 (1069 to 1079) | per run [1072, 1073, 1079, 1076, 1069]
+  scan fresh   us 1071 (1069 to 1075) | per run [1071, 1069, 1075, 1073, 1071]
+  scan just/fresh, times 0.995 (0.988 to 1.003)
+  scan rested/fresh, times 1.003 (0.998 to 1.004)
+  get just    us 389 (388 to 389) | per run [388, 389, 389, 388, 389]
+  get rested  us 388 (387 to 389) | per run [388, 389, 387, 387, 388]
+  get fresh   us 388 (387 to 388) | per run [388, 388, 387, 387, 388]
+  get just/fresh, times 1.001 (0.999 to 1.003)
+  get rested/fresh, times 0.999 (0.999 to 1.001)
+  updates/s 4429 (4421 to 4435) rested only 4432 (4423 to 4435)
+  burst: KB read/update 26.6 (26.6 to 26.6) written 28.9 (28.8 to 29.0) MB/s 246 (246 to 246)
+  size GB rested 15.9 (15.9 to 15.9) fresh 10.3 (10.3 to 10.3)
+  reads/s just 8766 (8763 to 8767) KB read per op 28.2 (28.2 to 28.2)
+  reads/s rested 8765 (8749 to 8767) KB read per op 28.2 (28.2 to 28.2)
+  reads/s fresh 8767 (8763 to 8768) KB read per op 28.2 (28.2 to 28.2)
+
+== wiredtiger-4k, 3 repeats
+  scan just    us 2024 (2009 to 2057) | per run [2024, 2057, 2009]
+  scan rested  us 2028 (2027 to 2031) | per run [2031, 2027, 2028]
+  scan fresh   us 2165 (2151 to 2173) | per run [2165, 2151, 2173]
+  scan just/fresh, times 0.935 (0.925 to 0.956)
+  scan rested/fresh, times 0.938 (0.933 to 0.942)
+  get just    us 120 (119 to 122) | per run [120, 122, 119]
+  get rested  us 120 (120 to 121) | per run [121, 120, 120]
+  get fresh   us 129 (128 to 130) | per run [129, 128, 130]
+  get just/fresh, times 0.929 (0.920 to 0.951)
+  get rested/fresh, times 0.933 (0.928 to 0.936)
+  updates/s 15356 (15340 to 15381) rested only 15344 (15340 to 15353)
+  burst: KB read/update 4.0 (3.9 to 4.0) written 5.3 (5.3 to 5.3) MB/s 142 (142 to 142)
+  size GB rested 18.2 (18.1 to 18.2) fresh 13.8 (13.8 to 13.8)
+  reads/s just 12896 (12687 to 12983) KB read per op 9.5 (9.5 to 9.5)
+  reads/s rested 12864 (12846 to 12879) KB read per op 9.5 (9.5 to 9.5)
+  reads/s fresh 12034 (11993 to 12114) KB read per op 9.5 (9.5 to 9.5)

@@ -1,0 +1,279 @@
+{
+ "main": {
+  "mix": {
+   "z0": 0.0,
+   "z1": 0.45,
+   "q": 0.05,
+   "w": 0.5
+  },
+  "rho": 0.693,
+  "nominal": {
+   "policy": "tiering",
+   "T": 3.23,
+   "bits": 8.07,
+   "buffer_mb": 66.3,
+   "exit": null,
+   "obj": 2.2954
+  },
+  "tiering": {
+   "policy": "tiering",
+   "T": 20.0,
+   "bits": 5.0,
+   "buffer_mb": 70.0,
+   "exit": 0,
+   "obj": 6.931471805599453e+19
+  },
+  "leveling": {
+   "policy": "leveling",
+   "T": 5.63,
+   "bits": 1.0,
+   "buffer_mb": 74.7,
+   "exit": 0,
+   "obj": 8.204
+  },
+  "chosen": {
+   "policy": "leveling",
+   "T": 5.63,
+   "bits": 1.0,
+   "buffer_mb": 74.7,
+   "exit": 0,
+   "obj": 8.204
+  },
+  "grid": [
+   8.207219767904654,
+   "leveling",
+   6,
+   1.0
+  ],
+  "our_leveled_worst": 8.5561,
+  "chosen_exact": 8.204
+ },
+ "rho 0.25": {
+  "mix": {
+   "z0": 0.0,
+   "z1": 0.45,
+   "q": 0.05,
+   "w": 0.5
+  },
+  "rho": 0.25,
+  "nominal": {
+   "policy": "tiering",
+   "T": 3.23,
+   "bits": 8.07,
+   "buffer_mb": 66.3,
+   "exit": null,
+   "obj": 2.2954
+  },
+  "tiering": {
+   "policy": "tiering",
+   "T": 20.0,
+   "bits": 5.0,
+   "buffer_mb": 70.0,
+   "exit": 0,
+   "obj": 2.5e+19
+  },
+  "leveling": {
+   "policy": "leveling",
+   "T": 4.01,
+   "bits": 1.61,
+   "buffer_mb": 74.0,
+   "exit": 0,
+   "obj": 5.6416
+  },
+  "chosen": {
+   "policy": "leveling",
+   "T": 4.01,
+   "bits": 1.61,
+   "buffer_mb": 74.0,
+   "exit": 0,
+   "obj": 5.6416
+  },
+  "grid": [
+   5.641654695469999,
+   "leveling",
+   4,
+   1.5
+  ],
+  "our_leveled_worst": 6.3489,
+  "chosen_exact": 5.6416
+ },
+ "rho 1": {
+  "mix": {
+   "z0": 0.0,
+   "z1": 0.45,
+   "q": 0.05,
+   "w": 0.5
+  },
+  "rho": 1.0,
+  "nominal": {
+   "policy": "tiering",
+   "T": 3.23,
+   "bits": 8.07,
+   "buffer_mb": 66.3,
+   "exit": null,
+   "obj": 2.2954
+  },
+  "tiering": {
+   "policy": "tiering",
+   "T": 20.0,
+   "bits": 5.0,
+   "buffer_mb": 70.0,
+   "exit": 0,
+   "obj": 1e+20
+  },
+  "leveling": {
+   "policy": "leveling",
+   "T": 6.74,
+   "bits": 1.0,
+   "buffer_mb": 74.7,
+   "exit": 0,
+   "obj": 9.5335
+  },
+  "chosen": {
+   "policy": "leveling",
+   "T": 6.74,
+   "bits": 1.0,
+   "buffer_mb": 74.7,
+   "exit": 0,
+   "obj": 9.5335
+  },
+  "grid": [
+   9.534577510021208,
+   "leveling",
+   7,
+   1.0
+  ],
+  "our_leveled_worst": 9.7441,
+  "chosen_exact": 9.5335
+ },
+ "rho 2": {
+  "mix": {
+   "z0": 0.0,
+   "z1": 0.45,
+   "q": 0.05,
+   "w": 0.5
+  },
+  "rho": 2.0,
+  "nominal": {
+   "policy": "tiering",
+   "T": 3.23,
+   "bits": 8.07,
+   "buffer_mb": 66.3,
+   "exit": null,
+   "obj": 2.2954
+  },
+  "tiering": {
+   "policy": "tiering",
+   "T": 20.0,
+   "bits": 5.0,
+   "buffer_mb": 70.0,
+   "exit": 0,
+   "obj": 2e+20
+  },
+  "leveling": {
+   "policy": "leveling",
+   "T": 12.14,
+   "bits": 1.0,
+   "buffer_mb": 74.7,
+   "exit": 0,
+   "obj": 12.6306
+  },
+  "chosen": {
+   "policy": "leveling",
+   "T": 12.14,
+   "bits": 1.0,
+   "buffer_mb": 74.7,
+   "exit": 0,
+   "obj": 12.6306
+  },
+  "grid": [
+   12.63070340778688,
+   "leveling",
+   12,
+   1.0
+  ],
+  "our_leveled_worst": 12.7322,
+  "chosen_exact": 12.6306
+ },
+ "1% empty lookups": {
+  "mix": {
+   "z0": 0.01,
+   "z1": 0.44,
+   "q": 0.05,
+   "w": 0.5
+  },
+  "rho": 0.693,
+  "nominal": {
+   "policy": "tiering",
+   "T": 3.23,
+   "bits": 8.28,
+   "buffer_mb": 66.1,
+   "exit": null,
+   "obj": 2.2863
+  },
+  "tiering": {
+   "policy": "tiering",
+   "T": 20.0,
+   "bits": 5.0,
+   "buffer_mb": 70.0,
+   "exit": 0,
+   "obj": 6.931471805599453e+19
+  },
+  "leveling": {
+   "policy": "leveling",
+   "T": 5.64,
+   "bits": 1.0,
+   "buffer_mb": 74.7,
+   "exit": 0,
+   "obj": 8.2043
+  },
+  "chosen": {
+   "policy": "leveling",
+   "T": 5.64,
+   "bits": 1.0,
+   "buffer_mb": 74.7,
+   "exit": 0,
+   "obj": 8.2043
+  },
+  "grid": [
+   8.207378674570888,
+   "leveling",
+   6,
+   1.0
+  ],
+  "our_leveled_worst": 8.5532,
+  "chosen_exact": 8.2043
+ },
+ "best T at 10 bits": [
+  8.2803,
+  "leveling",
+  6
+ ],
+ "cost lookup/scan/update": {
+  "lev T10 h10": [
+   1.0,
+   14.686,
+   4.919
+  ],
+  "lev T6 h10": [
+   1.0,
+   15.31,
+   3.512
+  ],
+  "lev T6 h1": [
+   1.021,
+   15.224,
+   3.405
+  ],
+  "lev T6 h5": [
+   1.003,
+   15.26,
+   3.45
+  ],
+  "tier T3 h8": [
+   1.018,
+   21.599,
+   1.516
+  ]
+ }
+}

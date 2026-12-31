@@ -1,0 +1,6 @@
+wiredtiger-4k / rested (WiredTiger 11.3.1: (November 13, 2024))
+  load... 300.307 s
+  write... 1303.8 s
+  rest... 300 s
+  read... 600.006 s
+  checking every record... ok

@@ -1,0 +1,180 @@
+==== before the reads ====
+
+** Compaction Stats [default] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) WPreComp(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L0     17/15    13.57 GB   0.8     73.2     0.0     73.2      99.3      99.3     26.2       0.0   3.5     27.9     37.9   2682.22            247.03       602    4.456    106M  2632K       0.0       0.0
+  L6    152/0      9.58 GB   0.0     19.6    12.6      7.0      16.6      16.6      9.6       0.0   1.3     37.9     32.0    529.63             49.02         5  105.926     20M  3145K       0.0       0.0
+ Sum    169/15    23.14 GB   0.0     92.7    12.6     80.1     115.9     115.9     35.7       0.0   4.0     29.6     36.9   3211.85            296.05       607    5.291    126M  5778K       0.0       0.0
+ Int      0/0      0.00 KB   0.0     40.9     7.9     33.1      45.5      45.5     12.4       0.0   4.8     31.6     35.1   1326.45            127.04       196    6.768     52M  5042K       0.0       0.0
+
+** Compaction Stats [default] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) WPreComp(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Low      0/0      0.00 KB   0.0     92.7    12.6     80.1      87.2      87.2      7.0       0.0   0.0     36.2     34.1   2620.82            244.71       135   19.413     96M  5778K       0.0       0.0
+High      0/0      0.00 KB   0.0      0.0     0.0      0.0      28.7      28.7     28.7       0.0   0.0      0.0     49.7    591.03             51.34       472    1.252     30M      0       0.0       0.0
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 961.7 total, 361.7 interval
+Flush(GB): cumulative 28.689, interval 9.382
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 115.88 GB write, 123.38 MB/s write, 92.73 GB read, 98.74 MB/s read, 3211.9 seconds
+Interval compaction: 45.47 GB write, 128.73 MB/s write, 40.93 GB read, 115.87 MB/s read, 1326.5 seconds
+Estimated pending compaction bytes: 0
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 313, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 313, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 358, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 313, total-stops: 358
+interval: 245 total count
+Block cache LRUCache@0x5aac79fd44d0#46759 capacity: 2.00 GB seed: 20396004 usage: 607.10 MB table_size: 262144 occupancy: 152222 collections: 2 last_copies: 0 last_secs: 0.017966 secs_since: 361
+Block cache entry stats(count,size,portion): FilterBlock(25334,89.37 MB,4.36376%) FilterMetaBlock(519,767.19 KB,0.0365824%) IndexBlock(126355,504.13 MB,24.6155%) Misc(16,61.41 KB,0.00292808%)
+
+** File Read Latency Histogram By Level [default] **
+** Level 0 read latency histogram (micros):
+Count: 47493 Average: 14395.3238  StdDev: 20383.17
+Min: 272  Median: 1199.0814  Max: 150126
+Percentiles: P50: 1199.08 P75: 36508.71 P99: 70089.65 P99.9: 74613.75 P99.99: 115014.00
+------------------------------------------------------
+(     250,     380 ]       34   0.072%   0.072% 
+(     380,     580 ]      166   0.350%   0.421% 
+(     580,     870 ]     7221  15.204%  15.625% ###
+(     870,    1300 ]    21332  44.916%  60.542% #########
+(    1300,    1900 ]     2984   6.283%  66.825% #
+(    1900,    2900 ]      718   1.512%  68.336% 
+(    2900,    4400 ]      299   0.630%  68.966% 
+(    4400,    6600 ]      155   0.326%  69.292% 
+(    6600,    9900 ]       71   0.149%  69.442% 
+(    9900,   14000 ]        2   0.004%  69.446% 
+(   14000,   22000 ]        3   0.006%  69.452% 
+(   22000,   33000 ]      164   0.345%  69.798% 
+(   33000,   50000 ]    11971  25.206%  95.003% #####
+(   50000,   75000 ]     2362   4.973%  99.977% #
+(   75000,  110000 ]        6   0.013%  99.989% 
+(  110000,  170000 ]        3   0.006%  99.996% 
+
+** Level 6 read latency histogram (micros):
+Count: 3814 Average: 10410.2813  StdDev: 18163.11
+Min: 327  Median: 1154.4487  Max: 61809
+Percentiles: P50: 1154.45 P75: 1773.83 P99: 61809.00 P99.9: 61809.00 P99.99: 61809.00
+------------------------------------------------------
+(     250,     380 ]        6   0.157%   0.157% 
+(     380,     580 ]      104   2.727%   2.884% #
+(     580,     870 ]      429  11.248%  14.132% ##
+(     870,    1300 ]     2068  54.221%  68.353% ###########
+(    1300,    1900 ]      321   8.416%  76.770% ##
+(    1900,    2900 ]       55   1.442%  78.212% 
+(    2900,    4400 ]        9   0.236%  78.448% 
+(    4400,    6600 ]       11   0.288%  78.736% 
+(    6600,    9900 ]        1   0.026%  78.762% 
+(   22000,   33000 ]        6   0.157%  78.920% 
+(   33000,   50000 ]      682  17.881%  96.801% ####
+(   50000,   75000 ]      122   3.199% 100.000% #
+
+
+** DB Stats **
+Uptime(secs): 961.7 total, 361.7 interval
+Cumulative writes: 30M writes, 30M keys, 19M commit groups, 1.5 writes per commit group, ingest: 28.72 GB, 30.58 MB/s
+Cumulative WAL: 30M writes, 0 syncs, 30000000.00 writes per sync, written: 28.72 GB, 30.58 MB/s
+Cumulative stall: 00:11:19.060 H:M:S, 70.6 percent
+Interval writes: 9758K writes, 9758K keys, 4606K commit groups, 2.1 writes per commit group, ingest: 9545.03 MB, 26.39 MB/s
+Interval WAL: 9758K writes, 0 syncs, 9758253.00 writes per sync, written: 9.32 GB, 26.39 MB/s
+Interval stall: 00:04:18.707 H:M:S, 71.5 percent
+Write Stall (count): write-buffer-manager-limit-stops: 0
+
+==== after reads ====
+
+** Compaction Stats [default] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) WPreComp(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L0      0/0      0.00 KB   0.2     89.5     0.0     89.5     113.7     113.7     24.1       0.0   4.0     30.7     38.9   2990.04            287.34       606    4.934    123M  4741K       0.0       0.0
+  L6    154/0      9.58 GB   0.0     40.7    24.1     16.6      26.1      26.1      9.6       0.0   1.1     62.5     40.1    666.99             97.79         6  111.165     42M    15M       0.0       0.0
+ Sum    154/0      9.58 GB   0.0    130.2    24.1    106.1     139.8     139.8     33.7       0.0   4.9     36.5     39.2   3657.03            385.12       612    5.976    165M    19M       0.0       0.0
+ Int      0/0      0.00 KB   0.0      0.0     0.0      0.0       0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [default] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) WPreComp(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Low      0/0      0.00 KB   0.0    130.2    24.1    106.1     111.1     111.1      5.0       0.0   0.0     43.5     37.1   3066.00            333.78       140   21.900    135M    19M       0.0       0.0
+High      0/0      0.00 KB   0.0      0.0     0.0      0.0      28.7      28.7     28.7       0.0   0.0      0.0     49.7    591.03             51.34       472    1.252     30M      0       0.0       0.0
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 2762.1 total, 361.8 interval
+Flush(GB): cumulative 28.689, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 139.83 GB write, 51.84 MB/s write, 130.25 GB read, 48.29 MB/s read, 3657.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Estimated pending compaction bytes: 0
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 313, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 313, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 358, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 313, total-stops: 358
+interval: 0 total count
+Block cache LRUCache@0x5aac79fd44d0#46759 capacity: 2.00 GB seed: 20396004 usage: 2.00 GB table_size: 524288 occupancy: 502428 collections: 5 last_copies: 0 last_secs: 0.063143 secs_since: 361
+Block cache entry stats(count,size,portion): DataBlock(481358,1.88 GB,93.9668%) FilterBlock(3498,12.17 MB,0.594273%) FilterMetaBlock(154,114.39 KB,0.00545457%) IndexBlock(17405,68.84 MB,3.36117%) Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [default] **
+** Level 0 read latency histogram (micros):
+Count: 444818 Average: 3333.6410  StdDev: 11260.61
+Min: 89  Median: 214.7895  Max: 198511
+Percentiles: P50: 214.79 P75: 430.52 P99: 50308.87 P99.9: 72071.00 P99.99: 74247.22
+------------------------------------------------------
+(      76,     110 ]     2391   0.538%   0.538% 
+(     110,     170 ]   141796  31.877%  32.415% ######
+(     170,     250 ]   139715  31.409%  63.824% ######
+(     250,     380 ]    42503   9.555%  73.379% ##
+(     380,     580 ]    28540   6.416%  79.796% #
+(     580,     870 ]    22539   5.067%  84.863% #
+(     870,    1300 ]    28559   6.420%  91.283% #
+(    1300,    1900 ]     5122   1.151%  92.434% 
+(    1900,    2900 ]     1934   0.435%  92.869% 
+(    2900,    4400 ]      614   0.138%  93.007% 
+(    4400,    6600 ]      279   0.063%  93.070% 
+(    6600,    9900 ]      120   0.027%  93.097% 
+(    9900,   14000 ]       14   0.003%  93.100% 
+(   14000,   22000 ]       35   0.008%  93.108% 
+(   22000,   33000 ]     1608   0.361%  93.469% 
+(   33000,   50000 ]    24544   5.518%  98.987% #
+(   50000,   75000 ]     4599   1.034% 100.021% 
+(   75000,  110000 ]       22   0.005% 100.026% 
+(  110000,  170000 ]        7   0.002% 100.028% 
+(  170000,  250000 ]        1   0.000% 100.028% 
+
+** Level 6 read latency histogram (micros):
+Count: 31081893 Average: 181.1138  StdDev: 675.43
+Min: 45  Median: 159.4459  Max: 157142
+Percentiles: P50: 159.45 P75: 202.25 P99: 361.89 P99.9: 809.48 P99.99: 1186.39
+------------------------------------------------------
+(      34,      51 ]        1   0.000%   0.000% 
+(      51,      76 ]       17   0.000%   0.000% 
+(      76,     110 ]   597008   1.921%   1.921% 
+(     110,     170 ] 18133675  58.342%  60.262% ############
+(     170,     250 ] 11361625  36.554%  96.816% #######
+(     250,     380 ]   788572   2.537%  99.353% #
+(     380,     580 ]   133587   0.430%  99.783% 
+(     580,     870 ]    45907   0.148%  99.931% 
+(     870,    1300 ]    24997   0.080% 100.011% 
+(    1300,    1900 ]    13246   0.043% 100.054% 
+(    1900,    2900 ]    10231   0.033% 100.087% 
+(    2900,    4400 ]     4728   0.015% 100.102% 
+(    4400,    6600 ]     1644   0.005% 100.107% 
+(    6600,    9900 ]      629   0.002% 100.109% 
+(    9900,   14000 ]       10   0.000% 100.109% 
+(   14000,   22000 ]       14   0.000% 100.109% 
+(   22000,   33000 ]      501   0.002% 100.111% 
+(   33000,   50000 ]     5645   0.018% 100.129% 
+(   50000,   75000 ]     1003   0.003% 100.132% 
+(   75000,  110000 ]        3   0.000% 100.132% 
+(  110000,  170000 ]        4   0.000% 100.132% 
+
+
+** DB Stats **
+Uptime(secs): 2762.1 total, 361.8 interval
+Cumulative writes: 30M writes, 30M keys, 19M commit groups, 1.5 writes per commit group, ingest: 28.72 GB, 10.65 MB/s
+Cumulative WAL: 30M writes, 0 syncs, 30000000.00 writes per sync, written: 28.72 GB, 10.65 MB/s
+Cumulative stall: 00:11:19.060 H:M:S, 24.6 percent
+Interval writes: 0 writes, 0 keys, 0 commit groups, 0.0 writes per commit group, ingest: 0.00 MB, 0.00 MB/s
+Interval WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 GB, 0.00 MB/s
+Interval stall: 00:00:0.000 H:M:S, 0.0 percent
+Write Stall (count): write-buffer-manager-limit-stops: 0

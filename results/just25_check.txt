@@ -1,0 +1,51 @@
+
+== rocksdb-universal: just from main, rested and fresh from main, repeats [1, 2, 3, 4, 5]
+ scan us: just 9723 (8964 to 10643) rested 2618 (2269 to 2870) fresh 919 (880 to 926)
+   just/fresh 11.02 (9.76 to 11.58)  removed by rest % 83 (78 to 83)
+   level at the end (second half) just/fresh 2.45 (1.04 to 3.29) just/rested 0.98 (0.38 to 1.06)
+   settled s 112 (91 to 291)
+   recovered s 1 of 5: [None, None, None, None, 291.32030798]
+   first window ms 101.0 (95.5 to 111.4)
+ get us: just 668 (602 to 709) rested 186 (185 to 190) fresh 163 (163 to 165)
+   just/fresh 4.05 (3.71 to 4.36)  removed by rest % 95 (95 to 96)
+   level at the end (second half) just/fresh 1.14 (1.02 to 1.14) just/rested 0.99 (0.90 to 1.01)
+   settled s 112 (91 to 301)
+   recovered s 2 of 5: [None, None, 361.889654759, None, 321.32030798]
+   first window ms 8.7 (8.1 to 9.5)
+ reads/s 8637 (7377 to 9740) p99 scan ms 33.8 (5.9 to 43.3)
+ updates/s 29305 (26337 to 30734) written during reads GB 10.5 (8.9 to 20.8)
+ written per byte of updates 6.10 (5.85 to 6.57) size GB 19.5 (10.3 to 24.5)
+
+== rocksdb-universal25: just from settings-just, rested and fresh from settings, repeats [1, 2, 3, 4, 5]
+ scan us: just 6969 (6306 to 10403) rested 912 (805 to 940) fresh 826 (809 to 838)
+   just/fresh 8.43 (7.79 to 12.41)  removed by rest % 99 (98 to 100)
+   level at the end (second half) just/fresh 1.07 (0.94 to 1.64) just/rested 1.06 (0.83 to 1.48)
+   settled s 231 (212 to 292)
+   recovered s 4 of 5: [322.428932768, 212.283436804, 231.220137009, 292.254944665, None]
+   first window ms 61.8 (59.6 to 134.5)
+ get us: just 519 (465 to 730) rested 152 (149 to 153) fresh 149 (148 to 151)
+   just/fresh 3.48 (3.15 to 4.85)  removed by rest % 99 (98 to 100)
+   level at the end (second half) just/fresh 0.98 (0.97 to 1.06) just/rested 0.99 (0.95 to 1.02)
+   settled s 231 (182 to 282)
+   recovered s 231 (212 to 282)
+   first window ms 6.0 (5.6 to 8.6)
+ reads/s 11808 (10631 to 13448) p99 scan ms 36.4 (34.3 to 43.8)
+ updates/s 30931 (29245 to 32206) written during reads GB 17.4 (12.5 to 23.6)
+ written per byte of updates 6.17 (5.72 to 6.36) size GB 10.6 (10.3 to 12.5)
+
+== 25% against the default, both right after the burst, same seeds, different days
+ reads served by 60 s, 25%/default 2.01 (1.20 to 2.27)
+ reads served by 120 s, 25%/default 0.88 (0.21 to 2.50)
+ reads served by 180 s, 25%/default 0.48 (0.22 to 1.19)
+ reads served by 300 s, 25%/default 1.09 (0.42 to 2.52)
+ reads served by 600 s, 25%/default 1.48 (1.10 to 1.82)
+ ahead for good after s [474, 260, 281, 328, 9]
+ scan ten-minute mean, 25%/default 0.68 (0.65 to 1.16)
+ get ten-minute mean, 25%/default 0.77 (0.66 to 1.21)
+
+ ten-second windows, scan ms, per run
+  r1 [59.9, 42.8, 42.7, 41.9, 35.9, 33.9, 34.6, 32.8, 34.1, 32.9, 33.1, 32.6, 31.8, 11.2, 8.0, 7.9, 7.2, 7.5, 7.5, 7.3, 6.6, 6.9, 7.2, 7.0, 7.2, 7.0, 7.2, 1.1, 1.0, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9]
+  r2 [85.1, 45.5, 37.6, 16.4, 15.7, 13.5, 11.6, 11.0, 10.4, 10.3, 9.9, 10.1, 10.3, 10.1, 10.2, 10.1, 10.2, 9.7, 10.4, 9.7, 1.2, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+  r3 [134.5, 50.2, 22.1, 16.0, 15.9, 15.5, 15.2, 14.3, 12.8, 9.1, 9.1, 8.6, 9.0, 8.8, 8.7, 8.9, 8.8, 8.5, 8.5, 8.2, 8.2, 8.3, 1.0, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+  r4 [61.8, 47.0, 31.1, 19.1, 18.0, 18.3, 17.7, 17.2, 16.5, 16.4, 13.1, 9.5, 9.2, 9.0, 8.8, 8.8, 9.2, 8.9, 8.9, 9.2, 9.2, 8.7, 9.2, 1.1, 1.0, 1.0, 1.0, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9]
+  r5 [59.6, 35.1, 34.5, 15.8, 15.0, 14.6, 14.0, 13.0, 13.0, 13.2, 12.9, 12.8, 12.8, 13.4, 13.3, 12.6, 13.0, 2.9, 1.6, 1.5, 1.5, 1.5, 1.4, 1.4, 1.4, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3]

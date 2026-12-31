@@ -1,0 +1,42 @@
+same-seed pairs, 25% / default, both just written
+ scan ten-minute mean [1.16, 0.67, 0.69, 0.68, 0.65]
+ scan mean over operations us, 25% then default [[1834, 1368, 1453, 1659, 1994], [2624, 3424, 2648, 3461, 2046]]
+  settled rocksdb-universal25 [292, 212, 231, 262, 222] second half us [877, 768, 783, 884, 1327] fresh [819, 818, 805, 827, 807]
+  settled rocksdb-universal [91, 112, 162, 91, 291] second half us [2249, 2872, 1920, 3018, 914] fresh [916, 931, 921, 918, 882]
+ get ten-minute mean [1.21, 0.82, 0.76, 0.77, 0.66]
+ get mean over operations us, 25% then default [[214, 178, 186, 192, 191], [204, 222, 220, 216, 229]]
+  settled rocksdb-universal25 [282, 222, 231, 242, 182] second half us [149, 144, 145, 146, 156] fresh [150, 148, 148, 148, 147]
+  settled rocksdb-universal [91, 112, 162, 91, 301] second half us [183, 188, 178, 187, 165] fresh [160, 165, 162, 164, 162]
+ reads served by 60 s [1.2, 2.01, 2.27, 2.02, 1.47]
+ reads served by 120 s [0.21, 0.88, 2.5, 0.5, 1.17]
+ reads served by 180 s [0.22, 0.48, 0.9, 0.39, 1.19]
+ reads served by 240 s [0.24, 0.85, 0.75, 0.43, 2.72]
+ reads served by 300 s [0.42, 1.24, 1.09, 0.86, 2.52]
+ reads served by 600 s [1.18, 1.82, 1.48, 1.59, 1.1]
+ largest number of reads behind [1492671.0, 516222.0, 382143.0, 834326.0, 218.0] at s [273, 204, 222, 232, 2]
+reads served in the first 180 s: 25% [223868.0, 356838.0, 365483.0, 326341.0, 345285.0] default [1039952.0, 738168.0, 408240.0, 847581.0, 291186.0]
+per run: end size GB, runs, compactions during reads, GB read / written by the process during reads, blocks per read
+  settings-just rocksdb-universal25  just   r1  10.6 runs 3 files 154 L0 2 comp 7 (before 132) R 106.6 W 23.6 reads/s 10631 scan2nd 877 blocks/read -1.13 upd/s 30931 burst GB after 42.6
+  settings-just rocksdb-universal25  just   r2  10.3 runs 1 files 152 L0 0 comp 6 (before 134) R 114.3 W 15.4 reads/s 13448 scan2nd 768 blocks/read -1.01 upd/s 29245 burst GB after 49.2
+  settings-just rocksdb-universal25  just   r3  10.3 runs 2 files 153 L0 1 comp 5 (before 134) R 112.5 W 17.4 reads/s 12799 scan2nd 783 blocks/read -0.81 upd/s 32006 burst GB after 42.2
+  settings-just rocksdb-universal25  just   r4  10.7 runs 2 files 153 L0 1 comp 7 (before 146) R 110.4 W 18.4 reads/s 11808 scan2nd 884 blocks/read -1.10 upd/s 29870 burst GB after 39.9
+  settings-just rocksdb-universal25  just   r5  12.5 runs 4 files 155 L0 3 comp 6 (before 132) R 110.0 W 12.5 reads/s 10752 scan2nd 1327 blocks/read -1.08 upd/s 32206 burst GB after 56.8
+  settings      rocksdb-universal25  rested r1  10.3 runs 2 files 153 L0 1 comp 0 (before None) R 114.2 W 0.0 reads/s 18299 scan2nd 826 blocks/read 1.81 upd/s 32334 burst GB after 48.8
+  settings      rocksdb-universal25  rested r2  10.6 runs 2 files 153 L0 1 comp 0 (before None) R 113.2 W 0.0 reads/s 17596 scan2nd 901 blocks/read 1.88 upd/s 31533 burst GB after 48.8
+  settings      rocksdb-universal25  rested r3  10.7 runs 2 files 153 L0 1 comp 0 (before None) R 112.3 W 0.0 reads/s 17319 scan2nd 939 blocks/read 1.90 upd/s 31096 burst GB after 42.0
+  settings      rocksdb-universal25  rested r4  10.3 runs 1 files 152 L0 0 comp 0 (before None) R 116.3 W 0.0 reads/s 18678 scan2nd 806 blocks/read 1.80 upd/s 29325 burst GB after 46.4
+  settings      rocksdb-universal25  rested r5  10.6 runs 3 files 154 L0 2 comp 0 (before None) R 112.2 W 0.0 reads/s 17450 scan2nd 897 blocks/read 1.88 upd/s 30144 burst GB after 41.7
+  settings      rocksdb-universal25  fresh  r1  10.3 runs 3 files 80 L0 2 comp 0 (before 44) R 113.5 W 0.0 reads/s 18241 scan2nd 819 blocks/read 1.25 upd/s 0 burst GB after 0.0
+  settings      rocksdb-universal25  fresh  r2  10.3 runs 3 files 151 L0 2 comp 0 (before 46) R 114.8 W 0.0 reads/s 18453 scan2nd 818 blocks/read 1.22 upd/s 0 burst GB after 0.0
+  settings      rocksdb-universal25  fresh  r3  10.3 runs 2 files 148 L0 1 comp 0 (before 43) R 115.2 W 0.0 reads/s 18494 scan2nd 805 blocks/read 1.27 upd/s 0 burst GB after 0.0
+  settings      rocksdb-universal25  fresh  r4  10.3 runs 2 files 153 L0 1 comp 0 (before 46) R 114.9 W 0.0 reads/s 18440 scan2nd 827 blocks/read 1.29 upd/s 0 burst GB after 0.0
+  settings      rocksdb-universal25  fresh  r5  10.3 runs 3 files 151 L0 2 comp 0 (before 43) R 116.6 W 0.0 reads/s 18702 scan2nd 807 blocks/read 1.26 upd/s 0 burst GB after 0.0
+  main          rocksdb-universal    just   r1  19.5 runs 3 files 154 L0 2 comp 7 (before 127) R 105.7 W 8.9 reads/s 8954 scan2nd 2249 blocks/read -1.41 upd/s 29305 burst GB after 61.8
+  main          rocksdb-universal    just   r2  24.1 runs 4 files 358 L0 0 comp 5 (before 146) R 105.7 W 10.5 reads/s 7377 scan2nd 2872 blocks/read -1.79 upd/s 30734 burst GB after 31.3
+  main          rocksdb-universal    just   r3  17.5 runs 4 files 155 L0 3 comp 4 (before 135) R 103.4 W 14.3 reads/s 8637 scan2nd 1920 blocks/read -1.26 upd/s 29818 burst GB after 48.2
+  main          rocksdb-universal    just   r4  24.5 runs 4 files 236 L0 2 comp 5 (before 128) R 107.5 W 8.9 reads/s 7402 scan2nd 3018 blocks/read -2.13 upd/s 26337 burst GB after 38.4
+  main          rocksdb-universal    just   r5  10.3 runs 1 files 152 L0 0 comp 9 (before 129) R 104.2 W 20.8 reads/s 9740 scan2nd 914 blocks/read -1.10 upd/s 29181 burst GB after 38.0
+  drift-2       rocksdb-universal    just   r1  12.2 runs 3 files 154 L0 2 comp 5 (before 147) R 110.8 W 19.0 reads/s 9821 scan2nd 1160 blocks/read -0.95 upd/s 31514 burst GB after 29.8
+drift-2 default just r1: scan mean 8502 get mean 574 settled 261
+ same-day pair, reads served 25%/default {60: 0.85, 120: 0.52, 180: 0.73, 300: 0.82, 600: 1.08}
+written per byte of updates, 25%/default pairs [1.085, 1.056, 0.97, 0.972, 0.869]
