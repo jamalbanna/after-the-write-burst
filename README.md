@@ -90,3 +90,7 @@ python3 run_all.py --out results/my-main --db /path/on/ssd --repeats 5 --trim --
 ## Use of AI
 
 Claude (Anthropic) was used to write the benchmark and analysis code and to run the experiments, as the paper states.
+
+## Licence
+
+MIT, see `LICENSE`. It covers the code and the results in this repository. RocksDB, WiredTiger, Endure and ArceKV are not included and have their own licences.
