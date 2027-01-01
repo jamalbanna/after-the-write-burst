@@ -1,0 +1,6 @@
+rocksdb-universal25 / rested (RocksDB 11.14.0)
+  load... 241.689 s
+  write... 388.266 s
+  rest... 300 s
+  read... 600.008 s
+  checking every record... ok

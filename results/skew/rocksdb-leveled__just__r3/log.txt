@@ -1,0 +1,5 @@
+rocksdb-leveled / just (RocksDB 11.14.0)
+  load... 42.0621 s
+  write... 304.655 s
+  read... 600.001 s
+  checking every record... ok

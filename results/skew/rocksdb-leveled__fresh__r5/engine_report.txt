@@ -1,0 +1,119 @@
+==== before the reads ====
+
+** Compaction Stats [default] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) WPreComp(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L0      2/0     80.20 MB   0.5      0.0     0.0      0.0       9.6       9.6      9.6       0.0   1.0      0.0    247.4     39.64              9.01       157    0.253     10M      0       0.0       0.0
+  L4      1/0     62.76 MB   0.2      0.0     0.0      0.0       0.0       0.0      0.0       6.9   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+  L5     13/0    815.84 MB   0.9      0.0     0.0      0.0       0.0       0.0      0.0       9.1   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+  L6    141/0      8.64 GB   0.0      0.0     0.0      0.0       0.0       0.0      0.0       8.6   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Sum    157/0      9.58 GB   0.0      0.0     0.0      0.0       9.6       9.6      9.6      24.7   1.0      0.0    247.4     39.64              9.01       157    0.253     10M      0       0.0       0.0
+ Int      0/0      0.00 KB   0.0      0.0     0.0      0.0       9.6       9.6      9.6      24.7   1.0      0.0    247.4     39.64              9.01       157    0.253     10M      0       0.0       0.0
+
+** Compaction Stats [default] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) WPreComp(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+High      0/0      0.00 KB   0.0      0.0     0.0      0.0       9.6       9.6      9.6       0.0   0.0      0.0    247.4     39.64              9.01       157    0.253     10M      0       0.0       0.0
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 42.4 total, 42.4 interval
+Flush(GB): cumulative 9.578, interval 9.578
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 9.58 GB write, 231.09 MB/s write, 0.00 GB read, 0.00 MB/s read, 39.6 seconds
+Interval compaction: 9.58 GB write, 231.12 MB/s write, 0.00 GB read, 0.00 MB/s read, 39.6 seconds
+Estimated pending compaction bytes: 0
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 115, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 115
+interval: 115 total count
+Block cache LRUCache@0x5def1df5a490#38578 capacity: 2.00 GB seed: 20396004 usage: 0.09 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 5.2e-05 secs_since: 42
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [default] **
+** Level 0 read latency histogram (micros):
+Count: 157 Average: 654.2420  StdDev: 106.51
+Min: 241  Median: 693.9286  Max: 983
+Percentiles: P50: 693.93 P75: 784.27 P99: 962.45 P99.9: 983.00 P99.99: 983.00
+------------------------------------------------------
+(     170,     250 ]        1   0.637%   0.637% 
+(     380,     580 ]       28  17.834%  18.471% ####
+(     580,     870 ]      126  80.255%  98.726% ################
+(     870,    1300 ]        2   1.274% 100.000% 
+
+
+** DB Stats **
+Uptime(secs): 42.4 total, 42.4 interval
+Cumulative writes: 10M writes, 10M keys, 10M commit groups, 1.0 writes per commit group, ingest: 9.61 GB, 231.90 MB/s
+Cumulative WAL: 10M writes, 0 syncs, 10000000.00 writes per sync, written: 9.61 GB, 231.90 MB/s
+Cumulative stall: 00:00:3.660 H:M:S, 8.6 percent
+Interval writes: 10M writes, 10M keys, 10M commit groups, 1.0 writes per commit group, ingest: 9841.92 MB, 231.93 MB/s
+Interval WAL: 10M writes, 0 syncs, 10000000.00 writes per sync, written: 9.61 GB, 231.93 MB/s
+Interval stall: 00:00:3.660 H:M:S, 8.6 percent
+Write Stall (count): write-buffer-manager-limit-stops: 0
+
+==== after reads ====
+
+** Compaction Stats [default] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) WPreComp(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L0      2/0     80.20 MB   0.5      0.0     0.0      0.0       9.6       9.6      9.6       0.0   1.0      0.0    247.4     39.64              9.01       157    0.253     10M      0       0.0       0.0
+  L4      1/0     62.76 MB   0.2      0.0     0.0      0.0       0.0       0.0      0.0       6.9   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+  L5     13/0    815.84 MB   0.9      0.0     0.0      0.0       0.0       0.0      0.0       9.1   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+  L6    141/0      8.64 GB   0.0      0.0     0.0      0.0       0.0       0.0      0.0       8.6   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Sum    157/0      9.58 GB   0.0      0.0     0.0      0.0       9.6       9.6      9.6      24.7   1.0      0.0    247.4     39.64              9.01       157    0.253     10M      0       0.0       0.0
+ Int      0/0      0.00 KB   0.0      0.0     0.0      0.0       0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [default] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) WPreComp(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+High      0/0      0.00 KB   0.0      0.0     0.0      0.0       9.6       9.6      9.6       0.0   0.0      0.0    247.4     39.64              9.01       157    0.253     10M      0       0.0       0.0
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 642.4 total, 42.3 interval
+Flush(GB): cumulative 9.578, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 9.58 GB write, 15.27 MB/s write, 0.00 GB read, 0.00 MB/s read, 39.6 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Estimated pending compaction bytes: 0
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 115, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 115
+interval: 0 total count
+Block cache LRUCache@0x5def1df5a490#38578 capacity: 2.00 GB seed: 20396004 usage: 2.00 GB table_size: 524288 occupancy: 502394 collections: 2 last_copies: 0 last_secs: 0.095031 secs_since: 42
+Block cache entry stats(count,size,portion): DataBlock(481384,1.88 GB,93.973%) FilterBlock(3439,12.16 MB,0.593819%) FilterMetaBlock(157,112.44 KB,0.00536144%) IndexBlock(17406,68.83 MB,3.36076%) Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [default] **
+** Level 0 read latency histogram (micros):
+Count: 9864812 Average: 170.6482  StdDev: 67.48
+Min: 52  Median: 161.9295  Max: 12689
+Percentiles: P50: 161.93 P75: 204.68 P99: 330.61 P99.9: 409.98 P99.99: 458.38
+------------------------------------------------------
+(      51,      76 ]       12   0.000%   0.000% 
+(      76,     110 ]    53835   0.546%   0.546% 
+(     110,     170 ]  5636751  57.140%  57.686% ###########
+(     170,     250 ]  3939649  39.936%  97.622% ########
+(     250,     380 ]   219202   2.222%  99.844% 
+(     380,     580 ]    36684   0.372% 100.216% 
+(     580,     870 ]     6828   0.069% 100.285% 
+(     870,    1300 ]     3094   0.031% 100.317% 
+(    1300,    1900 ]     1061   0.011% 100.327% 
+(    1900,    2900 ]      870   0.009% 100.336% 
+(    2900,    4400 ]      420   0.004% 100.341% 
+(    4400,    6600 ]      164   0.002% 100.342% 
+(    6600,    9900 ]      103   0.001% 100.343% 
+(    9900,   14000 ]        8   0.000% 100.343% 
+
+
+** DB Stats **
+Uptime(secs): 642.4 total, 42.3 interval
+Cumulative writes: 10M writes, 10M keys, 10M commit groups, 1.0 writes per commit group, ingest: 9.61 GB, 15.32 MB/s
+Cumulative WAL: 10M writes, 0 syncs, 10000000.00 writes per sync, written: 9.61 GB, 15.32 MB/s
+Cumulative stall: 00:00:3.660 H:M:S, 0.6 percent
+Interval writes: 0 writes, 0 keys, 0 commit groups, 0.0 writes per commit group, ingest: 0.00 MB, 0.00 MB/s
+Interval WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 GB, 0.00 MB/s
+Interval stall: 00:00:0.000 H:M:S, 0.0 percent
+Write Stall (count): write-buffer-manager-limit-stops: 0

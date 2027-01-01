@@ -1,0 +1,3 @@
+run,start_utc,end_utc,secs,exit,stolen_cpu_pct,disk_wait_pct
+rocksdb-universal25__fresh__r1,2026-12-31T11:49:43Z,2026-12-31T12:06:48Z,1025,0,0.0,62.88
+rocksdb-leveled__just__r1,2026-12-31T12:07:19Z,2026-12-31T12:29:11Z,1312,0,0.0,57.53

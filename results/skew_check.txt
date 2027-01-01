@@ -1,0 +1,67 @@
+
+== skew rocksdb-leveled: repeats [1, 2, 3, 4, 5]
+ scan us: just 3885 (2912 to 6957) rested 560 (554 to 571) fresh 434 (425 to 444)
+   just/fresh 8.95 (6.77 to 15.92)  lasting % 31.5 (25.9 to 32.7)  slower than fresh in 5 of 5
+   settled s 161 (141 to 181)  recovered s 0 of 5: [None, None, None, None, None]
+   first window ms 23.4 (13.1 to 74.8)
+ get us: just 316 (256 to 479) rested 61 (60 to 61) fresh 57 (56 to 58)
+   just/fresh 5.59 (4.55 to 8.47)  lasting % 7.7 (4.9 to 8.9)  slower than fresh in 5 of 5
+   settled s 171 (151 to 181)  recovered s 191 (160 to 261)
+   first window ms 1.2 (0.6 to 3.7)
+ reads/s just 28634 (27284 to 29385)  p99 scan ms 2.3 (2.1 to 2.5)  size GB 11.5 (11.4 to 11.5)
+ reads/s rested 36159 (35696 to 36304)  p99 scan ms 2.0 (1.9 to 2.1)  size GB 11.4 (11.4 to 11.5)
+ reads/s fresh 42340 (41349 to 43171)  p99 scan ms 1.3 (1.3 to 1.4)  size GB 10.3 (10.3 to 10.3)
+ updates/s 63988 (60293 to 65648)  written per byte of updates, burst to end 3.71 (3.55 to 3.77)
+ idle work ended after s 126 (106 to 139)  written while idle GB 13.6 (11.4 to 15.0)
+ blocks fetched per read, rested/fresh 1.18 (1.17 to 1.19)
+
+== skew rocksdb-universal: repeats [1, 2, 3, 4, 5]
+ scan us: just 2372 (1971 to 2573) rested 974 (446 to 1092) fresh 425 (421 to 438)
+   just/fresh 5.59 (4.50 to 6.03)  lasting % 128.4 (4.8 to 149.3)  slower than fresh in 5 of 5
+   settled s 131 (81 to 192)  recovered s 0 of 5: [None, None, None, None, None]
+   first window ms 34.6 (27.3 to 39.1)
+ get us: just 156 (130 to 160) rested 65 (59 to 67) fresh 58 (57 to 59)
+   just/fresh 2.66 (2.29 to 2.78)  lasting % 12.7 (0.5 to 15.2)  slower than fresh in 5 of 5
+   settled s 131 (81 to 192)  recovered s 1 of 5: [None, 181, None, None, None]
+   first window ms 2.3 (1.8 to 2.5)
+ reads/s just 22746 (19766 to 26241)  p99 scan ms 3.5 (2.9 to 4.4)  size GB 14.3 (13.1 to 15.2)
+ reads/s rested 25691 (23678 to 41099)  p99 scan ms 2.8 (1.4 to 3.1)  size GB 14.9 (10.4 to 15.7)
+ reads/s fresh 42304 (41257 to 42825)  p99 scan ms 1.3 (1.3 to 1.3)  size GB 10.3 (10.3 to 10.3)
+ updates/s 52410 (48437 to 55011)  written per byte of updates, burst to end 4.05 (3.62 to 4.14)
+ idle work ended after s 56 (36 to 143)  written while idle GB 6.1 (4.1 to 14.9)
+ blocks fetched per read, rested/fresh 1.67 (1.03 to 1.77)
+
+== skew rocksdb-universal25: repeats [1, 2, 3, 4, 5]
+ scan us: just 3280 (1645 to 4679) rested 457 (414 to 825) fresh 426 (413 to 428)
+   just/fresh 7.93 (3.86 to 11.32)  lasting % 10.6 (-2.8 to 99.8)  slower than fresh in 4 of 5
+   settled s 221 (151 to 241)  recovered s 3 of 5: [None, 221, 301, 241, None]
+   first window ms 35.2 (12.2 to 78.2)
+ get us: just 204 (122 to 264) rested 59 (59 to 64) fresh 58 (57 to 60)
+   just/fresh 3.57 (2.10 to 4.55)  lasting % 3.1 (-1.6 to 10.1)  slower than fresh in 3 of 5
+   settled s 211 (151 to 241)  recovered s 231 (171 to 241)
+   first window ms 1.9 (1.0 to 4.0)
+ reads/s just 28448 (26378 to 30436)  p99 scan ms 2.8 (2.7 to 3.4)  size GB 10.4 (10.3 to 11.4)
+ reads/s rested 40530 (28719 to 42355)  p99 scan ms 1.4 (1.2 to 2.5)  size GB 10.5 (10.3 to 13.2)
+ reads/s fresh 42147 (41375 to 43155)  p99 scan ms 1.3 (1.3 to 1.3)  size GB 10.3 (10.3 to 10.3)
+ updates/s 56445 (50532 to 58025)  written per byte of updates, burst to end 4.09 (4.03 to 4.17)
+ idle work ended after s 125 (73 to 162)  written while idle GB 13.1 (7.8 to 17.3)
+ blocks fetched per read, rested/fresh 1.04 (1.00 to 1.41)
+
+== skew wiredtiger: repeats [1, 2, 3]
+ scan us: just 517 (511 to 519) rested 516 (510 to 516) fresh 511 (510 to 512)
+   just/fresh 1.01 (1.00 to 1.02)  lasting % 1.1 (-0.4 to 1.2)  slower than fresh in 2 of 3
+   settled s 13 (12 to 13)  recovered s 13 (12 to 13)
+   first window ms 0.6 (0.6 to 0.7)
+ get us: just 154 (154 to 155) rested 155 (154 to 155) fresh 155 (155 to 155)
+   just/fresh 1.00 (0.99 to 1.00)  lasting % -0.3 (-0.4 to 0.2)  slower than fresh in 1 of 3
+   settled s 13 (12 to 13)  recovered s 13 (12 to 13)
+   first window ms 0.2 (0.2 to 0.2)
+ reads/s just 20959 (20942 to 20976)  p99 scan ms 18.7 (16.9 to 18.7)  size GB 14.8 (14.8 to 14.8)
+ reads/s rested 20948 (20947 to 20972)  p99 scan ms 17.7 (14.9 to 18.5)  size GB 14.8 (14.8 to 14.8)
+ reads/s fresh 20964 (20961 to 20971)  p99 scan ms 13.8 (13.7 to 17.7)  size GB 10.3 (10.3 to 10.3)
+ updates/s 8108 (8097 to 8114)  written per byte of updates, burst to end 15.89 (15.87 to 15.95)
+ idle work ended after s 206 (201 to 210)  written while idle GB 0.0 (0.0 to 0.0)
+
+== The questions fixed in advance (scans, pairs with the same seed)
+ lasting slowdown, default universal against leveled: larger in 4 of 5 pairs, difference in points 96 (-27 to 123)
+ lasting slowdown, default universal against the 25% limit: larger in 4 of 5 pairs, difference in points 102 (-95 to 142)

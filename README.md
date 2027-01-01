@@ -23,7 +23,7 @@ python3 paper_figures.py    # redraws the figures into figures/ (the paper uses 
 
 ## Results
 
-The paper uses 139 runs:
+The paper uses 193 runs:
 
 | Folder in `results/` | Runs | Content |
 |---|---|---|
@@ -32,12 +32,13 @@ The paper uses 139 runs:
 | `endure` | 30 | leveled compaction with the size ratio recommended by Endure |
 | `settings` | 19 | universal with a 25% space limit, WiredTiger with 4 KB leaf pages |
 | `settings-just` | 5 | the 25% limit with reads right after the burst |
+| `skew` | 54 | the three states again with uneven (Zipfian 0.99) requests |
 
-Not counted in the 139: `drift` and `drift-2` repeat five runs to check that the server's speed had not changed. `void-1-reopen-compaction` holds two runs from an early version with a mistake, explained in its `NOTE.md`. Small trial runs are not included.
+Not counted in the 193: `drift`, `drift-2` and `drift-3` repeat seven runs to check that the server's speed had not changed. `skew_runs.sh` explains why the check in `drift-3` was compared with `main`. `void-1-reopen-compaction` holds two runs from an early version with a mistake, explained in its `NOTE.md`. Small trial runs are not included.
 
 Each run folder has `summary.json` (totals), `samples.csv` (measurements over time), `engine_report.txt` and `log.txt`. `plan.json` records the options, the machine and the hash of the program used.
 
-The benchmark grew between batches, so `main`, `switch`, `endure` and `settings` each keep their source as `bench_used.cc`. `settings-just` used the same program as `settings`. Comparisons between batches are approximate, because the batches ran on different days.
+The benchmark grew between batches, so `main`, `switch`, `endure` and `settings` each keep their source as `bench_used.cc`. `settings-just` and `skew` used the same program as `settings`. Comparisons between batches are approximate, because the batches ran on different days.
 
 ## Files
 
@@ -48,12 +49,12 @@ The benchmark grew between batches, so `main`, `switch`, `endure` and `settings`
 | `validate.py` | checks that each run is complete and correct |
 | `analyze.py` | tables and graphs; its header defines recovery |
 | `switch_analysis.py` | when acting at the shift pays off |
-| `paper_*.py`, `*_check.py`, `just25_extra.py`, `why.py` | numbers and figures in the paper |
+| `paper_*.py`, `*_check.py`, `*_extra.py`, `why.py` | numbers and figures in the paper |
 | `endure/` | how we got settings from the published [Endure](https://github.com/BU-DiSC/endure) tuner |
 | `setup_server.sh` | builds RocksDB 11.14.0, WiredTiger 11.3.1 and the benchmark on Linux |
 | `*_runs.sh` | the scripts that ran each batch |
 
-`just25_check.py` was written before its five runs, and `just25_extra.py` after seeing them. `setup_arce.sh` builds ArceKV, which we tried but which is not part of the paper's results.
+`just25_check.py` and `skew_check.py` were written before their runs, and `just25_extra.py` and `skew_extra.py` after seeing the results. `setup_arce.sh` builds ArceKV, which we tried but which is not part of the paper's results.
 
 ## Run it yourself
 
@@ -81,7 +82,7 @@ python3 run_all.py --out results/my-main --db /path/on/ssd --repeats 5 --trim --
 
 ## Known limits
 
-- One machine type, one dataset size, and data that is updated uniformly.
+- One machine type and one dataset size. Most runs update records evenly; only `skew` does not.
 - Each thread waits for its last read before it sends the next.
 - `cache_mb` is the engine's cache. RocksDB also uses write buffers on top of it.
 - One thread loads the keys in order, the best case for a fresh database.
